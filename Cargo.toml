@@ -1,0 +1,31 @@
+[package]
+name = "weirdnet-contacts"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.99"
+description = "A contact book for Weirdnet apps: trusted and blocked identities, presence with privacy rules (base to everyone, detail to trusted contacts), signed text direct messages with delivery state and an offline queue, and contact links, served over weirdnet-service."
+authors = ["Weird Brains LLC"]
+license = "BSD-3-Clause"
+repository = "https://github.com/WeirdBrains/weirdnet-contacts"
+documentation = "https://docs.rs/weirdnet-contacts"
+readme = "README.md"
+keywords = ["contacts", "presence", "messaging", "p2p", "weirdnet"]
+categories = ["network-programming"]
+include = ["src/**", "examples/**", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[lints.clippy]
+dbg_macro = "deny"
+todo = "deny"
+
+[dependencies]
+weirdnet-net = "0.8.2"
+weirdnet-service = "0.1"
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync"] }
+serde_json = "1"
