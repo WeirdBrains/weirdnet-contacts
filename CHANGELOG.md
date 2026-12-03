@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-02
+
 ### Added
 
 - `Book`: contacts that are unknown, trusted or blocked, a ban list keyed by identity that outlives trust, per-contact detail audience, and a merge for your own devices.
