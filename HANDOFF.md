@@ -2,6 +2,13 @@
 
 Running log for [weirdnet-contacts](https://github.com/WeirdBrains/weirdnet-contacts), newest first. Shared rules: the collective `AGENTS.md` and this repo's [AGENTS.md](AGENTS.md).
 
+## 2026-12-14: weirdnet-net 0.9 (release 0.2.0)
+
+- What changed: weirdnet-net 0.8.2 → 0.9.0 and weirdnet-service 0.1 → 0.2.0; no code changes were needed. Commit: the one that adds this entry.
+- Checks run: `cargo fmt --check`, `cargo clippy --locked --all-targets --all-features -- -D warnings`, `cargo test --locked --all-features` and `cargo test --locked`, against the published weirdnet-net 0.9.0.
+- Not tested: live networks and devices.
+- What's left and next: release v0.2.0 with the release tool from this commit once CI is green, then update the version on the Weirdnet site.
+
 ## 2026-12-02: released 0.1.0
 
 - Tag [v0.1.0](https://github.com/WeirdBrains/weirdnet-contacts/releases/tag/v0.1.0), on [crates.io](https://crates.io/crates/weirdnet-contacts/0.1.0), cut on green CI of f451f32. docs.rs builds [0.1.0](https://docs.rs/weirdnet-contacts/0.1.0).
