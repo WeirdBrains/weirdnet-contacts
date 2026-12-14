@@ -2,6 +2,13 @@
 
 Running log for [weirdnet-contacts](https://github.com/WeirdBrains/weirdnet-contacts), newest first. Shared rules: the collective `AGENTS.md` and this repo's [AGENTS.md](AGENTS.md).
 
+## 2026-12-14: v0.2.0 released
+
+- What changed: released v0.2.0 with the release tool from [8f687b2](https://github.com/WeirdBrains/weirdnet-contacts/commit/8f687b224b7dcc254b2e254948af3261adac5eff): release commit [1396aa1](https://github.com/WeirdBrains/weirdnet-contacts/commit/1396aa117573f3a79bf28aefb6460fb413ef2e45), tag [v0.2.0](https://github.com/WeirdBrains/weirdnet-contacts/releases/tag/v0.2.0), on [crates.io](https://crates.io/crates/weirdnet-contacts/0.2.0) and [docs.rs](https://docs.rs/weirdnet-contacts/0.2.0).
+- Checks run: the release tool checks before the commit; CI on the release commit passed (CI run 49364693114).
+- Not tested: live networks and devices.
+- What's left and next: nothing for this release; the Weirdnet site lists v0.2.0.
+
 ## 2026-12-14: weirdnet-net 0.9 (release 0.2.0)
 
 - What changed: weirdnet-net 0.8.2 → 0.9.0 and weirdnet-service 0.1 → 0.2.0; no code changes were needed. Commit: the one that adds this entry.
